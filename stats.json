@@ -1,0 +1,63 @@
+{
+ "repo": "1500000-united-states-apis-for-agents-by-agentpopulation",
+ "title": "United States API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 1525945,
+ "unique_urls": 1525945,
+ "services": 6801,
+ "formats": {
+  "xml": 20853,
+  "json": 1471553,
+  "geojson": 7232,
+  "csv": 26241,
+  "gtfs": 2,
+  "gbfs": 64
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 1095206,
+  "Government & Open Data": 334914,
+  "Transport & Mobility": 34639,
+  "Hydrology & Oceans": 19310,
+  "Environment": 9322,
+  "Statistics & Economy": 6922,
+  "Weather & Climate": 6719,
+  "Health": 6401,
+  "Hazards": 4906,
+  "Energy": 2690,
+  "Maritime": 2440,
+  "Science": 1023,
+  "Aviation": 1018,
+  "Finance": 434,
+  "Other": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `US` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/United_States_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 500000
+  },
+  {
+   "name": "data/United_States_API_Endpoints_AgentPopulation_part02.csv.gz",
+   "rows": 500000
+  },
+  {
+   "name": "data/United_States_API_Endpoints_AgentPopulation_part03.csv.gz",
+   "rows": 500000
+  },
+  {
+   "name": "data/United_States_API_Endpoints_AgentPopulation_part04.csv.gz",
+   "rows": 25945
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
